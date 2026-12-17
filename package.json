@@ -1,0 +1,16 @@
+{
+  "name": "yuva-performance-project",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Yuva Youth Innovation & Skill Fellowship landing page — front-end performance optimization project",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "build": "node scripts/build.mjs",
+    "audit:mobile": "node scripts/run-lighthouse.mjs mobile",
+    "audit:desktop": "node scripts/run-lighthouse.mjs desktop"
+  },
+  "devDependencies": {
+    "lighthouse": "^12.6.0"
+  }
+}
